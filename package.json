@@ -1,0 +1,47 @@
+{
+  "name": "@capacitor-plugins/cobrowse",
+  "version": "1.0.0",
+  "description": "Capacitor plugin for Cobrowse SDK integration on Web and Android platforms",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint . --ext ts",
+    "fmt": "prettier --write \"src/**/*.ts\" \"android/src/**/*.kt\"",
+    "verify": "npm run build && npm run lint",
+    "docgen": "docgen --api CobrowsePlugin --output-readme README.md --output-json docs.json"
+  },
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "cobrowse",
+    "remote-support",
+    "cobrowsing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "cobrowse-sdk-js": "^3.24.0"
+  },
+  "files": [
+    "dist/",
+    "android/src/main/",
+    "android/build.gradle"
+  ],
+  "capacitor": {
+      "android": {
+        "src": "android"
+      }
+  }
+}

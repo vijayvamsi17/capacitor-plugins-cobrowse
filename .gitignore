@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.aar
+
+# Android
+.idea/
+.classpath
+.project
+.settings/
+bin/
+gen/
+local.properties
+gradle.properties
+*.iml
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# IDEs
+.vscode/
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Build output
+*.tsbuildinfo

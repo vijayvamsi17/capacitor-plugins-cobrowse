@@ -1,0 +1,10 @@
+{
+  "appId": "your.app.id",
+  "appName": "Your App",
+  "webDir": "dist",
+  "plugins": {
+    "Cobrowse": {
+      "platforms": ["web", "android"]
+    }
+  }
+}
